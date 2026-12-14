@@ -145,7 +145,7 @@ figcaption { font: 400 10px/1.5 var(--mono); letter-spacing: .2em; text-transfor
   .abertura-reel .onda { display: none; }
   .obra-corpo, .voz, .leia { grid-template-columns: minmax(0, 1fr); }
   .obra-cabeca { flex-direction: column; align-items: flex-start; }
-  .obra-selo { width: 120px; }
+  .obra-selo { width: 120px; align-self: center; }
   .card-festival { max-width: 460px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .som[aria-pressed="true"] .onda i { animation: none; transform: none; } }
